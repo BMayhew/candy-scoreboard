@@ -1,0 +1,106 @@
+.manager {
+  min-height: 100vh;
+  padding: 16px;
+  background: #1a1a2e;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.manager-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.manager-header h1 {
+  font-size: 1.4rem;
+}
+
+.status {
+  font-size: 0.8rem;
+  padding: 4px 10px;
+  border-radius: 20px;
+}
+.status.on { background: #2e7d32; }
+.status.off { background: #c62828; }
+
+.manager-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.score-control {
+  background: rgba(255,255,255,0.06);
+  border-radius: 14px;
+  overflow: hidden;
+  border: 2px solid var(--team-color);
+}
+
+.score-control-header {
+  background: var(--team-color);
+  padding: 10px 16px;
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: #fff;
+  text-shadow: 0 1px 3px rgba(0,0,0,0.4);
+}
+
+.score-control-body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px 10px;
+}
+
+.score-control-value {
+  font-size: 2.4rem;
+  font-weight: 800;
+  min-width: 60px;
+  text-align: center;
+}
+
+.score-btn-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.score-btn {
+  min-width: 52px;
+  height: 40px;
+  border-radius: 8px;
+  border: none;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  color: #fff;
+  transition: transform 0.1s;
+}
+.score-btn:active {
+  transform: scale(0.9);
+}
+.score-btn.plus {
+  background: #2e7d32;
+}
+.score-btn.minus {
+  background: #c62828;
+}
+
+.reset-btn {
+  margin-top: 8px;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  background: #444;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+}
+.reset-btn:active {
+  background: #666;
+}

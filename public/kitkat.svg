@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 120">
+  <defs>
+    <linearGradient id="kkGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E53935"/>
+      <stop offset="50%" stop-color="#C62828"/>
+      <stop offset="100%" stop-color="#8E0000"/>
+    </linearGradient>
+    <linearGradient id="kkBar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6D3B00"/>
+      <stop offset="30%" stop-color="#5D3200"/>
+      <stop offset="100%" stop-color="#3E2100"/>
+    </linearGradient>
+  </defs>
+  <!-- Red wrapper -->
+  <rect x="5" y="8" width="190" height="104" rx="10" fill="url(#kkGrad)"/>
+  <!-- White oval background for logo -->
+  <ellipse cx="100" cy="38" rx="70" ry="22" fill="#fff" opacity="0.95"/>
+  <!-- KIT KAT text -->
+  <text x="100" y="36" text-anchor="middle" font-family="'Arial Black', Impact, sans-serif" font-weight="900" font-size="20" fill="#C62828" letter-spacing="1">KIT</text>
+  <text x="100" y="50" text-anchor="middle" font-family="'Arial Black', Impact, sans-serif" font-weight="900" font-size="20" fill="#C62828" letter-spacing="1">KAT</text>
+  <!-- Chocolate fingers -->
+  <rect x="25" y="65" width="35" height="40" rx="5" fill="url(#kkBar)"/>
+  <rect x="65" y="65" width="35" height="40" rx="5" fill="url(#kkBar)"/>
+  <rect x="105" y="65" width="35" height="40" rx="5" fill="url(#kkBar)"/>
+  <rect x="145" y="65" width="35" height="40" rx="5" fill="url(#kkBar)"/>
+  <!-- Finger highlights -->
+  <rect x="28" y="67" width="8" height="36" rx="3" fill="#8B5E3C" opacity="0.4"/>
+  <rect x="68" y="67" width="8" height="36" rx="3" fill="#8B5E3C" opacity="0.4"/>
+  <rect x="108" y="67" width="8" height="36" rx="3" fill="#8B5E3C" opacity="0.4"/>
+  <rect x="148" y="67" width="8" height="36" rx="3" fill="#8B5E3C" opacity="0.4"/>
+  <!-- Break line between fingers -->
+  <line x1="62" y1="66" x2="62" y2="105" stroke="#2A1500" stroke-width="1.5"/>
+  <line x1="102" y1="66" x2="102" y2="105" stroke="#2A1500" stroke-width="1.5"/>
+  <line x1="142" y1="66" x2="142" y2="105" stroke="#2A1500" stroke-width="1.5"/>
+</svg>
